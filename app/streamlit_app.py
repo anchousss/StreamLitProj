@@ -89,7 +89,7 @@ if uploaded_file is not None:
                         st.image(
                             processed_img,
                             width=150,
-                            caption="Вход модели после препроцессинга",
+                            caption="Вывод для модели после препроцессинга",
                         )
                 else:
                     st.error(f"Ошибка API {response.status_code}: {response.text}")
